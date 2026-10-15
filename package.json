@@ -27,17 +27,17 @@
     "url": "https://github.com/CrashBytes/ai-code-review-agent.git"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.131.0",
+    "@anthropic-ai/sdk": "^0.134.0",
     "@octokit/rest": "^22.0.1"
   },
   "overrides": {
     "serialize-javascript": "^7.0.3",
-    "brace-expansion": "^5.0.8",
+    "brace-expansion": "^5.0.12",
     "js-yaml": "^4.3.2"
   },
   "devDependencies": {
     "chai": "^6.3.0",
-    "eslint": "^10.11.0",
+    "eslint": "^10.12.0",
     "mocha": "^12.0.3",
     "sinon": "^22.1.0"
   },
